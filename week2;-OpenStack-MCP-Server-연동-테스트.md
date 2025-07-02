@@ -1,3 +1,5 @@
+> 2주차에 있었던 OpenStack 연동 방안 3가지에 대한 간단한 MCP Server 구현
+
 # OpenStack SDK
 
 - 저장소 :
