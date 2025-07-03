@@ -2,11 +2,11 @@
 
 # OpenStack SDK
 
-- 저장소 : https://github.com/choieastsea/simple-openstack-mcp
+- 저장소 : 
 
 # OpenStack CLI
 
-- 저장소 :
+- 저장소 : https://github.com/choieastsea/simple-openstack-mcp
 
 # OpenStack API
 
