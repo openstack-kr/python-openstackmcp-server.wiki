@@ -2,7 +2,7 @@
 
 # OpenStack SDK
 
-- 저장소 : 
+- 저장소 : https://github.com/openstack-kr/python-openstackmcp-server/tree/sdk-base
 
 # OpenStack CLI
 
